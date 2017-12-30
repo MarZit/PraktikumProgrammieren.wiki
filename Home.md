@@ -2,7 +2,7 @@
 ## Branch auf aktuellen Stand bringen
 1. Unstaged Changes überprüfen
 2. Commits überprüfen
-3. Neuesten Stand vom master pullen
+
 ## Ablauf in der Shell
 1. In lokales git Verzeichnis des Projekts gehen
 2. git rm -r --cached . ausführen (Löscht alle getrackten Dateien)
