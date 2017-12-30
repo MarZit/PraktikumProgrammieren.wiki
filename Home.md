@@ -1,4 +1,4 @@
-# Vorbereitung für die Verwendung der .gitignore
+# Vorbereitung für die Verwendung der gitignore Datei
 ## Branch auf aktuellen Stand bringen
 1. Unstaged Changes überprüfen
 2. Commits überprüfen
