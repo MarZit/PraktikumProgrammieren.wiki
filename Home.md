@@ -5,7 +5,7 @@
 
 ## Ablauf in der Shell
 1. In lokales git Verzeichnis des Projekts gehen
-2. git rm -r --cached . ausführen (Löscht alle getrackten Dateien)
+2. git rm -r --cached . ausführen (Löscht alle getrackten Dateien --> der Punkt am ende ist nötig!)
 3. git add . ausführen (Trackt alle Dateien, mit Ausnahme der in .gitignore aufgeführten Dateien/Ordnern)
 
 Die .gitignore Datei befindet sich im Projektordner Praktikum Programmieren
